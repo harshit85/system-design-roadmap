@@ -209,3 +209,6 @@ There are 25 more on the [question list](https://systemdesignbites.com/questions
 - [SystemDesignBites on YouTube](https://www.youtube.com/channel/UCwWLZ8mABw0r-Zuqy10UsOg)
 
 Found a mistake or a missing topic? Open an issue.
+## License
+
+This roadmap is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). If you reuse it, please credit SystemDesignBites and link to https://systemdesignbites.com.
